@@ -10,6 +10,8 @@
 (local utils (require :lib.utils))
 (local merge-tables (. utils :merge-tables))
 
+(local raylib-ffi (require :lib.raylib.ffi))
+
 (local colors (require :lib.raylib.colors))
 (local cursor (require :lib.raylib.cursor))
 (local drawing (require :lib.raylib.drawing))
